@@ -99,7 +99,12 @@ class OgrDatasource:
                 else:
                     # old driver
                     mem_driver = ogr.GetDriverByName('Memory')
-                self.datasource = mem_driver.CopyDataSource(file_datasource, 'memoryCopy')
+                #self.datasource = mem_driver.CopyDataSource(file_datasource, 'memoryCopy')
+                self.datasource = mem_driver.CreateDataSource('memoryCopy')
+                for i in range(file_datasource.GetLayerCount()):
+                    source_layer = file_datasource.GetLayerByIndex(i)
+                    layer_name = source_layer.GetName()
+                    memory_layer = self.datasource.CopyLayer(source_layer, layer_name)
 
 
     def set_query(self, query):
