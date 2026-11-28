@@ -71,7 +71,7 @@ basicgeometriesduplicate:
   Writing ways
   Writing relations
   Writing file footer
-  $ xmllint --format basic_geometries_duplicate.osm | diff -uNr - $TESTDIR/basic_geometries.xml
+  $ xmllint --format basic_geometries_duplicate.osm | diff -uNr - $TESTDIR/basic_geometries_duplicate.xml
 
 multigeometries:
   $ ogr2osm -f $TESTDIR/shapefiles/multi_geometries.kml
@@ -127,7 +127,7 @@ multigeometriesduplicate:
   Writing ways
   Writing relations
   Writing file footer
-  $ xmllint --format multi_geometries_duplicate.osm | diff -uNr - $TESTDIR/multi_geometries.xml
+  $ xmllint --format multi_geometries_duplicate.osm | diff -uNr - $TESTDIR/multi_geometries_duplicate.xml
 
 collection:
   $ ogr2osm -f $TESTDIR/shapefiles/collection.kml
@@ -183,7 +183,7 @@ collectionduplicate:
   Writing ways
   Writing relations
   Writing file footer
-  $ xmllint --format collection_duplicate.osm | diff -uNr - $TESTDIR/collection.xml
+  $ xmllint --format collection_duplicate.osm | diff -uNr - $TESTDIR/collection_duplicate.xml
 
 unnecessary_collection:
   $ ogr2osm -f $TESTDIR/shapefiles/unnecessary_collection.geojson

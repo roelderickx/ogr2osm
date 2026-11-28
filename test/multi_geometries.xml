@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="ogr2osm 1.2.1" upload="false">
   <node visible="true" id="-1" lat="33.4843" lon="-23.0967">
+    <tag k="id" v="3"/>
     <tag k="Name" v="TestMultiPoint"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -14,6 +15,7 @@
     <tag k="icon" v=""/>
   </node>
   <node visible="true" id="-2" lat="33.4821" lon="-23.1061">
+    <tag k="id" v="3"/>
     <tag k="Name" v="TestMultiPoint"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -27,6 +29,7 @@
     <tag k="icon" v=""/>
   </node>
   <node visible="true" id="-3" lat="33.4817" lon="-23.0975">
+    <tag k="id" v="3"/>
     <tag k="Name" v="TestMultiPoint"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -219,6 +222,7 @@
     <nd ref="-11"/>
     <nd ref="-12"/>
     <nd ref="-13"/>
+    <tag k="id" v="11"/>
     <tag k="Name" v="TestMultiLinestring"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -249,6 +253,7 @@
     <nd ref="-29"/>
     <nd ref="-30"/>
     <nd ref="-31"/>
+    <tag k="id" v="11"/>
     <tag k="Name" v="TestMultiLinestring"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -284,6 +289,7 @@
     <nd ref="-52"/>
     <nd ref="-53"/>
     <nd ref="-54"/>
+    <tag k="id" v="11"/>
     <tag k="Name" v="TestMultiLinestring"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -430,6 +436,7 @@
     <member type="way" ref="-170" role="outer"/>
     <member type="way" ref="-178" role="inner"/>
     <tag k="type" v="multipolygon"/>
+    <tag k="id" v="19"/>
     <tag k="Name" v="TestMultiPolygon"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>

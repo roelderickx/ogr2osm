@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <osm version="0.6" generator="ogr2osm 1.2.1" upload="false">
   <node visible="true" id="49" lat="33.4838" lon="-23.094721">
+    <tag k="id" v="3"/>
     <tag k="Name" v="TestPoint"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -174,6 +175,7 @@
     <nd ref="31"/>
     <nd ref="30"/>
     <nd ref="29"/>
+    <tag k="id" v="5"/>
     <tag k="Name" v="TestLinestring"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -259,6 +261,7 @@
     <nd ref="-42"/>
     <nd ref="-43"/>
     <nd ref="27"/>
+    <tag k="id" v="7"/>
     <tag k="Name" v="TestPolygonOnlyOuter"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>
@@ -330,6 +333,7 @@
     <member type="way" ref="-87" role="outer"/>
     <member type="way" ref="-95" role="inner"/>
     <tag k="type" v="multipolygon"/>
+    <tag k="id" v="13"/>
     <tag k="Name" v="TestPolygonWithInner"/>
     <tag k="description" v=""/>
     <tag k="timestamp" v=""/>

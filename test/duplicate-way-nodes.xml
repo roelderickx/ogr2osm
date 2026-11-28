@@ -849,11 +849,11 @@
     <tag k="typePlan" v="bestemmingsplan"/>
     <tag k="beleidsmatigVerantwoordelijkeOverheid" v="gemeentelijke overheid"/>
     <tag k="naamOverheid" v="Gemeente Aalsmeer"/>
-    <tag k="overheidsCode" v="358"/>
+    <tag k="overheidsCode" v="0358"/>
     <tag k="naam" v="Schinkelpolder"/>
     <tag k="locatieNaam" v="Schinkelpolder"/>
     <tag k="planstatus" v="ontwerp"/>
-    <tag k="datum" v="2013-02-11"/>
+    <tag k="datum" v="2013/02/11"/>
     <tag k="verwijzingNaarTekst" v="(3:rb_NL.IMRO.0358.BPSchinkelpolder-ON01_index.html,r_NL.IMRO.0358.BPSchinkelpolder-ON01_index.html,t_NL.IMRO.0358.BPSchinkelpolder-ON01_index.pdf)"/>
     <tag k="typeTekst" v="(3:bijlage bij regels,regels,toelichting)"/>
     <tag k="ondergrond" v="o_NL.IMRO.0823.BPBGfase12010-VG02.dxf"/>

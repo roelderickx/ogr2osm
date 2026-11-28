@@ -25,18 +25,17 @@ usage:
   options:
     -h, --help            show this help message and exit
     --version             show program's version number and exit
-    -t TRANSLATION, --translation TRANSLATION
+    -t, --translation TRANSLATION
                           Select the attribute-tags translation method. See the
                           translations/ directory for valid values.
     --encoding ENCODING   Encoding of the source file. If specified, overrides
                           the default of utf-8
     --sql SQLQUERY        SQL query to execute on a PostgreSQL source
     --no-memory-copy      Do not make an in-memory working copy
-    -e EPSG_CODE, --epsg EPSG_CODE
-                          EPSG code of source file. Do not include the 'EPSG:'
+    -e, --epsg EPSG_CODE  EPSG code of source file. Do not include the 'EPSG:'
                           prefix. If specified, overrides projection from source
                           metadata if it exists.
-    -p PROJ4_STRING, --proj4 PROJ4_STRING
+    -p, --proj4 PROJ4_STRING
                           PROJ.4 string. If specified, overrides projection from
                           source metadata if it exists.
     --gis-order           Consider the source coordinates to be in traditional
@@ -57,8 +56,7 @@ usage:
     --saveid SAVEID       Save last ID after execution to a file.
     --positive-id         Cause ID to increment. Use with care, this option can
                           cause problems when used inappropriately
-    -o OUTPUT, --output OUTPUT
-                          Set destination .osm file name and location.
+    -o, --output OUTPUT   Set destination .osm file name and location.
     -f, --force           Force overwrite of output file.
     --pbf                 Write the output as a PBF file in stead of an OSM file
     --no-upload-false     Omit upload=false from the completed file to suppress
