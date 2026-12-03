@@ -200,7 +200,7 @@ def parse_commandline(logger):
         parser.error("ERROR: output file '%s' exists" % params.outputFile)
 
     if params.maxTagLength < len(OsmDataWriter.TAG_OVERFLOW):
-        params.maxTagValueLength = sys.maxsize
+        params.maxTagLength = sys.maxsize
 
     return params
 
